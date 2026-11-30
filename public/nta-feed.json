@@ -1,7 +1,23 @@
 {
-  "fetchedAt": "2026-11-23T14:14:26.478Z",
+  "fetchedAt": "2026-11-30T15:04:00.913Z",
   "source": "live",
   "items": [
+    {
+      "id": "s301eee509ee2f68dc6014898c309e86bf-uploads-2026-11-20261127999504939-pdf",
+      "kind": "notice",
+      "title": "Opportunity for candidates allotted an Examination City outside their four preferences to select another Examination City – UGC-NET December 2026 – reg.",
+      "url": "https://cdnbbsr.s3waas.gov.in/s301eee509ee2f68dc6014898c309e86bf/uploads/2026/11/20261127999504939.pdf",
+      "published": "2026-11-27",
+      "source": "nta"
+    },
+    {
+      "id": "s301eee509ee2f68dc6014898c309e86bf-uploads-2026-11-20261125928720756-pdf",
+      "kind": "notice",
+      "title": "Advance Intimation of Examination City for UGC-NET December 2026 – reg.",
+      "url": "https://cdnbbsr.s3waas.gov.in/s301eee509ee2f68dc6014898c309e86bf/uploads/2026/11/20261125928720756.pdf",
+      "published": "2026-11-25",
+      "source": "nta"
+    },
     {
       "id": "301eee509ee2f68dc6014898c309e86bf-uploads-2026-11-202611191150926021-pdf",
       "kind": "notice",
