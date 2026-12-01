@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T00:45:00Z",
+  "updatedAt": "2026-12-01T01:00:00Z",
   "items": [
     {
       "id": "casa-velazquez-air-2027-2028",
@@ -152,6 +152,63 @@
       "verified": true,
       "verifyNote": "Confirmed on official Villa Albertine page. Applications open to 21 Jan 2027 23:59 Paris time. Exploratory 1-3 month residencies. Covers international travel, accommodation, daily living stipend, insurance. Requires French partner letter of support. Not production residency.",
       "addedAt": "2026-11-28T00:45:00Z"
+    },
+    {
+      "id": "ucross-fall-2027",
+      "title": "Ucross General Studio Residency Fall 2027",
+      "org": "Ucross Foundation",
+      "country": "United States",
+      "location": "Ucross, Wyoming",
+      "deadline": "2027-01-15",
+      "deadlineType": "fixed",
+      "category": "residency",
+      "funding": "Fund: application fee only\nApplication fee: $40\nProgramme fee: none\nTravel: you pay\nStay: covered\nLiving: covered\nYou pay in total: $40 + travel (plus $50 refundable deposit)",
+      "eligibility": "Visual artists, writers, composers, choreographers, interdisciplinary and performance artists, collaborative teams. Professional standing required; emerging and established welcome. No students. Any nationality. Age: not stated. Language: English. IELTS: not required. NET: not required.",
+      "url": "https://ucrossfoundation.submittable.com/",
+      "officialUrl": "https://www.ucrossfoundation.org/",
+      "visaSponsor": "not stated",
+      "phdType": null,
+      "verified": true,
+      "verifyNote": "Confirmed on official Ucross site and FAQ. Open call 1 Nov 2026 to 15 Jan 2027 11:59 MT for Fall 2027 (Aug-early Dec). Private studio, housing, meals by chef, $1,500 stipend. Residents pay own travel and materials. No residency fee.",
+      "addedAt": "2026-12-01T01:00:00Z"
+    },
+    {
+      "id": "fawc-visual-arts-2027-2028",
+      "title": "Visual Arts Fellowship 2027-2028",
+      "org": "Fine Arts Work Center",
+      "country": "United States",
+      "location": "Provincetown, Massachusetts",
+      "deadline": "2027-02-07",
+      "deadlineType": "fixed",
+      "category": "residency",
+      "funding": "Fund: application fee only\nApplication fee: $65 (from 1 Dec; earlier tiers $40/$55)\nProgramme fee: none\nTravel: you pay\nStay: covered\nLiving: covered\nYou pay in total: $65 + travel",
+      "eligibility": "Emerging visual artists. Must be 18+ and not enrolled in a degree program during the fellowship year. Any nationality (international welcome; SSN/ITIN required if accepted). Age: 18+. Language: English. IELTS: not required. NET: not required. No formal degree required.",
+      "url": "https://fawc.org/apply/",
+      "officialUrl": "https://fawc.org/apply/",
+      "visaSponsor": "not stated",
+      "phdType": null,
+      "verified": true,
+      "verifyNote": "Confirmed on official FAWC apply and FAQ pages. Visual Arts deadline 7 Feb 2027. 7-month residency Oct 1 2027-Apr 30 2028: private apartment, studio (~400 sq ft), $1300 monthly stipend + $1000 exit stipend. Application fee tiered; limited waivers for international outside North America/Western Europe.",
+      "addedAt": "2026-12-01T01:00:00Z"
+    },
+    {
+      "id": "monson-arts-spring-2027",
+      "title": "Monson Arts Spring 2027 Open Call",
+      "org": "Monson Arts",
+      "country": "United States",
+      "location": "Monson, Maine",
+      "deadline": "2027-01-15",
+      "deadlineType": "fixed",
+      "category": "residency",
+      "funding": "Fund: application fee only\nApplication fee: $25\nProgramme fee: none\nTravel: you pay\nStay: covered\nLiving: covered\nYou pay in total: $25 + travel",
+      "eligibility": "Artists and writers in visual arts, writing, photography, film, related fields at any career stage. Any nationality. Age: not stated. Language: English. IELTS: not required. NET: not required. No formal degree required.",
+      "url": "https://monsonarts.org/residencies/overview/",
+      "officialUrl": "https://monsonarts.org/residencies/overview/",
+      "visaSponsor": "not stated",
+      "phdType": null,
+      "verified": true,
+      "verifyNote": "Confirmed on official Monson Arts overview and FAQ. Open call 1 Dec 2026-15 Jan 2027 for Spring 2027 sessions (2 or 4 weeks). Private studio, bedroom in shared housing, all meals, stipend $500 (4 weeks) or $250 (2 weeks). Access to wood/metal shops. No travel reimbursement.",
+      "addedAt": "2026-12-01T01:00:00Z"
     }
   ]
 }
