@@ -1,1 +1,24 @@
-PLACEHOLDER_FOR_CONTENT
+{
+  "updatedAt": "2026-12-03T00:45:00Z",
+  "items": [
+    {
+      "id": "casa-velazquez-air-2027-2028",
+      "title": "Artistes en résidence 2027-2028",
+      "org": "Casa de Velázquez / Académie de France à Madrid",
+      "country": "Spain",
+      "location": "Madrid",
+      "deadline": "2026-11-27",
+      "deadlineType": "fixed",
+      "category": "residency",
+      "funding": "Fund: fully funded\nApplication fee: free\nProgramme fee: none\nTravel: not stated\nStay: covered\nLiving: covered\nYou pay in total: not stated",
+      "eligibility": "Higher artistic studies diploma or significant artistic practice. Open to any nationality. Age: must be of legal age (major). Language: good command of French required; dossier and interview in French. IELTS: not required. NET: not required.",
+      "url": "https://www.casadevelazquez.org/que-pasa-en-la-casa/detail/appel-artistes-en-residence-2027-2028",
+      "officialUrl": "https://www.casadevelazquez.org/que-pasa-en-la-casa/detail/appel-artistes-en-residence-2027-2028",
+      "visaSponsor": "not stated",
+      "phdType": null,
+      "verified": true,
+      "verifyNote": "Confirmed on official Casa de Velázquez page. Open 19 Oct–27 Nov 2026. Housing and studio provided. Monthly stipend amount for 2027-28 not yet approved by board (previous year €3,600/month for housed artists). Application free.",
+      "addedAt": "2026-11-26T00:46:14Z"
+    }
+  ]
+}
