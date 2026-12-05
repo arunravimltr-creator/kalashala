@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T00:45:00Z",
+  "updatedAt": "2026-12-05T00:45:39Z",
   "items": [
     {
       "id": "casa-velazquez-air-2027-2028",
@@ -76,6 +76,63 @@
       "verified": true,
       "verifyNote": "Confirmed on official Innovate Artist Grants site. Fall 2026 cycle open, deadline 15 Dec 2026 11:59 PM PST. $1,800 grant to one visual artist; $35 application fee. Simple application with images of work.",
       "addedAt": "2026-12-04T00:45:00Z"
+    },
+    {
+      "id": "air-insilo-2027-when-the-hourless-seeps",
+      "title": "AIR InSILo 2027 Residency: when the hourless seeps",
+      "org": "AIR InSILo",
+      "country": "Austria",
+      "location": "Hollabrunn",
+      "deadline": "2026-12-30",
+      "deadlineType": "fixed",
+      "category": "residency",
+      "funding": "Fund: fully funded\nApplication fee: free\nProgramme fee: none\nTravel: covered (up to €400)\nStay: covered\nLiving: covered (honorarium up to €2,450)\nYou pay in total: not stated",
+      "eligibility": "Artists worldwide in any medium. Not currently enrolled in undergraduate or graduate programmes (PhD candidates eligible). Priority for underrepresented artists, those from countries with limited arts support, working mothers, LGBTIQA+. Degree: not required (professional practice). Who can apply: international artists. IELTS: not required. NET: not required. Language: English, German or Russian. Age: not stated.",
+      "url": "https://in-silo.com/opencalls",
+      "officialUrl": "https://in-silo.com/opencalls",
+      "visaSponsor": "not stated",
+      "phdType": null,
+      "verified": true,
+      "verifyNote": "Confirmed on official AIR InSILo open calls page. Stage 1 open until 30 Dec 2026. 7-week fully funded residency (April-May or June-July 2027) with honorarium up to €2,450, materials up to €400, travel up to €400, accommodation and workshops. Stage 1: 3-sentence motivation + portfolio link (free; anonymous option).",
+      "addedAt": "2026-12-05T00:45:39Z"
+    },
+    {
+      "id": "art-circle-wolfgangsee-2027",
+      "title": "ART CIRCLE Austria Wolfgangsee 2027",
+      "org": "ART CIRCLE International",
+      "country": "Austria",
+      "location": "St. Wolfgang",
+      "deadline": "2026-12-15",
+      "deadlineType": "fixed",
+      "category": "residency",
+      "funding": "Fund: partial\nApplication fee: free\nProgramme fee: none\nTravel: you pay\nStay: covered\nLiving: covered (€500 stipend + meals)\nYou pay in total: not stated",
+      "eligibility": "Professional working artists from all fields, focus on visual arts (performance also welcome). Students not eligible except PhD researchers. Open to any nationality. Degree: professional practice or PhD. Who can apply: international artists. IELTS: not required. NET: not required. Language: English. Age: not stated.",
+      "url": "https://artcircle.si/odprti-poziv/",
+      "officialUrl": "https://artcircle.si/wp-content/uploads/2026/10/OPEN_CALL_AC_Wolfgangsee_2027.pdf",
+      "visaSponsor": "not stated",
+      "phdType": null,
+      "verified": true,
+      "verifyNote": "Confirmed on official ART CIRCLE site and PDF open call. Deadline 15 Dec 2026. 11-19 April 2027 residency: free hotel accommodation and meals, €500 stipend, up to €400 materials. Artist pays own travel. Apply by email with form and attachments.",
+      "addedAt": "2026-12-05T00:45:39Z"
+    },
+    {
+      "id": "haystack-open-studio-residency-2027",
+      "title": "Haystack Open Studio Residency 2027",
+      "org": "Haystack Mountain School of Crafts",
+      "country": "United States",
+      "location": "Deer Isle, Maine",
+      "deadline": "2026-12-09",
+      "deadlineType": "fixed",
+      "category": "residency",
+      "funding": "Fund: fully funded\nApplication fee: free\nProgramme fee: none\nTravel: you pay\nStay: covered\nLiving: covered (room and board)\nYou pay in total: not stated",
+      "eligibility": "Individuals 21 years or older working in craft, art, design, writing or other creative disciplines. National and international artists eligible. Students may apply if available. Degree: not required. Who can apply: self-directed makers worldwide. IELTS: not required. NET: not required. Language: English. Age: 21+.",
+      "url": "https://www.haystack-mtn.org/open-studio-residency",
+      "officialUrl": "https://www.haystack-mtn.org/open-studio-residency",
+      "visaSponsor": "not stated",
+      "phdType": null,
+      "verified": true,
+      "verifyNote": "Confirmed on official Haystack page. Deadline 9 Dec 2026 11:59 pm EST. Two-week residency 23 May–4 June 2027: free participation, room and board for selected (~50). Artists pay own travel and most materials (studio consumables and firings covered). Apply via SlideRoom; limited to first 1,000 submissions. No application fee.",
+      "addedAt": "2026-12-05T00:45:39Z"
     }
   ]
 }
