@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T00:45:39Z",
+  "updatedAt": "2026-12-06T00:45:00Z",
   "items": [
     {
       "id": "casa-velazquez-air-2027-2028",
@@ -133,6 +133,63 @@
       "verified": true,
       "verifyNote": "Confirmed on official Haystack page. Deadline 9 Dec 2026 11:59 pm EST. Two-week residency 23 May–4 June 2027: free participation, room and board for selected (~50). Artists pay own travel and most materials (studio consumables and firings covered). Apply via SlideRoom; limited to first 1,000 submissions. No application fee.",
       "addedAt": "2026-12-05T00:45:39Z"
+    },
+    {
+      "id": "an-talla-solais-cairdeas-2027",
+      "title": "Càirdeas / The Kinship Residency 2027",
+      "org": "An Talla Solais",
+      "country": "United Kingdom",
+      "location": "Ullapool, Scottish Highlands",
+      "deadline": "2026-12-14",
+      "deadlineType": "fixed",
+      "category": "residency",
+      "funding": "Fund: partial\nApplication fee: free\nProgramme fee: none\nTravel: not stated\nStay: covered\nLiving: you pay\nYou pay in total: not stated",
+      "eligibility": "BPOC visual artists working in any medium. Degree: not stated. Who can apply: Black and People of Colour (BPOC) artists. IELTS: not required. NET: not required. Language: English. Age: not stated.",
+      "url": "https://www.antallasolais.org/opencall",
+      "officialUrl": "https://www.antallasolais.org/opencall",
+      "visaSponsor": "not stated",
+      "phdType": null,
+      "verified": true,
+      "verifyNote": "Confirmed on official An Talla Solais open call page. Deadline 14 Dec 2026 midnight. 3-week winter residency Jan/Feb/Mar 2027. Professional fee £750/week, studio, coastal self-catering accommodation, mentorship day, solo exhibition covered. Artist pays own day-to-day living costs. Apply by email to angela@antallasolais.org. Open to BPOC visual artists.",
+      "addedAt": "2026-12-06T00:45:00Z"
+    },
+    {
+      "id": "tofte-lake-artist-educators-2027",
+      "title": "Artist Educators Residency 2027",
+      "org": "Tofte Lake Center",
+      "country": "United States",
+      "location": "Ely, Minnesota",
+      "deadline": "2026-12-31",
+      "deadlineType": "fixed",
+      "category": "residency",
+      "funding": "Fund: partial\nApplication fee: free\nProgramme fee: none\nTravel: you pay\nStay: covered\nLiving: you pay\nYou pay in total: not stated",
+      "eligibility": "Artists who currently teach at a K-12 or higher educational institution or identify as a freelance teaching artist. Degree: not stated. Who can apply: teaching artists (international eligible as no nationality restriction stated). IELTS: not required. NET: not required. Language: English. Age: 18+.",
+      "url": "https://www.toftelake.org/faqs",
+      "officialUrl": "https://www.toftelake.org/faqs",
+      "visaSponsor": "not stated",
+      "phdType": null,
+      "verified": true,
+      "verifyNote": "Confirmed on official Tofte Lake Center FAQs. Applications open 1–31 Dec 2026 for 2027 season. 10-day residency 13–23 June 2027 for 6 artist educators. Lodging provided, $700 stipend. Artist pays own travel and most meals. Free to apply. Priority to new applicants. Check site for application form.",
+      "addedAt": "2026-12-06T00:45:00Z"
+    },
+    {
+      "id": "joshua-tree-highlands-2027-2028",
+      "title": "Joshua Tree Highlands Artist Residency 2027-2028",
+      "org": "Joshua Tree Highlands Artist Residency (JTHAR)",
+      "country": "United States",
+      "location": "Joshua Tree, California",
+      "deadline": "2026-12-15",
+      "deadlineType": "fixed",
+      "category": "residency",
+      "funding": "Fund: partial\nApplication fee: $45\nProgramme fee: none\nTravel: you pay\nStay: covered\nLiving: covered (via $1,500 scholarship)\nYou pay in total: $45",
+      "eligibility": "Artists 18 years or older working in any medium except music. All nationalities. Degree: not required. Who can apply: international artists. IELTS: not required. NET: not required. Language: English. Age: 18+.",
+      "url": "https://www.jthar.org/",
+      "officialUrl": "https://www.jthar.org/apply.html",
+      "visaSponsor": "not stated",
+      "phdType": null,
+      "verified": true,
+      "verifyNote": "Confirmed on official JTHAR site. Applications open until 15 Dec 2026 for 2027-28 seven-week residencies (May-Jun, Aug-Oct 2027, Jan-Mar 2028). $1,500 scholarship, housing and studio provided. $45 application fee via CaFÉ. Artist pays own travel. Open to US and international artists.",
+      "addedAt": "2026-12-06T00:45:00Z"
     }
   ]
 }
