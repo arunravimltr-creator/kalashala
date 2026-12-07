@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T00:45:00Z",
+  "updatedAt": "2026-12-07T00:45:00Z",
   "items": [
     {
       "id": "casa-velazquez-air-2027-2028",
@@ -190,6 +190,63 @@
       "verified": true,
       "verifyNote": "Confirmed on official JTHAR site. Applications open until 15 Dec 2026 for 2027-28 seven-week residencies (May-Jun, Aug-Oct 2027, Jan-Mar 2028). $1,500 scholarship, housing and studio provided. $45 application fee via CaFÉ. Artist pays own travel. Open to US and international artists.",
       "addedAt": "2026-12-06T00:45:00Z"
+    },
+    {
+      "id": "anderson-center-2027-residency",
+      "title": "Anderson Center at Tower View Artist Residency Program 2027",
+      "org": "Anderson Center at Tower View",
+      "country": "United States",
+      "location": "Red Wing, Minnesota",
+      "deadline": "2027-01-12",
+      "deadlineType": "fixed",
+      "category": "residency",
+      "funding": "Fund: partial\nApplication fee: $30\nProgramme fee: none\nTravel: you pay\nStay: covered\nLiving: covered (meals and groceries)\nYou pay in total: $30",
+      "eligibility": "Emerging, mid-career, and established artists in visual, literary, performing and interdisciplinary arts. Degree: not required (professional standing). Who can apply: artists based anywhere in the world. IELTS: not required. NET: not required. Language: English. Age: not stated.",
+      "url": "https://www.andersoncenter.org/residency-program/",
+      "officialUrl": "https://www.andersoncenter.org/residency-program/",
+      "visaSponsor": "not stated",
+      "phdType": null,
+      "verified": true,
+      "verifyNote": "Confirmed on official Anderson Center page. Applications open for 2027 season (May-Oct). Deadline 12 Jan 2027 noon CST. Housing, private studio, chef-prepared meals and groceries provided. No programme fee. $30 application fee. Travel self-funded. Open to international artists.",
+      "addedAt": "2026-12-07T00:45:00Z"
+    },
+    {
+      "id": "ucross-fall-2027",
+      "title": "Ucross Foundation Fall 2027 Artist Residency",
+      "org": "Ucross Foundation",
+      "country": "United States",
+      "location": "Ucross, Wyoming",
+      "deadline": "2027-01-15",
+      "deadlineType": "fixed",
+      "category": "residency",
+      "funding": "Fund: partial\nApplication fee: $40\nProgramme fee: none\nTravel: you pay ($1,500 stipend offsets)\nStay: covered\nLiving: covered (chef-prepared meals)\nYou pay in total: $40",
+      "eligibility": "Visual artists, writers, composers, choreographers, interdisciplinary and performance artists with professional standing. Students not eligible. Degree: not required. Who can apply: artists from the United States and the world. IELTS: not required. NET: not required. Language: English. Age: not stated.",
+      "url": "https://www.ucrossfoundation.org/",
+      "officialUrl": "https://ucrossfoundation.submittable.com/submit",
+      "visaSponsor": "not stated",
+      "phdType": null,
+      "verified": true,
+      "verifyNote": "Confirmed on official Ucross site and FAQs. Open call for Fall 2027 (Aug-early Dec) from 1 Nov 2026 to 15 Jan 2027 11:59 pm MT. $40 application fee (no waivers). $1,500 stipend, private living and studio, meals provided. Travel self-funded. Open to international artists. $50 refundable deposit if selected.",
+      "addedAt": "2026-12-07T00:45:00Z"
+    },
+    {
+      "id": "helene-wurlitzer-2028",
+      "title": "Helene Wurlitzer Foundation Artist Residency Grants 2028",
+      "org": "The Helene Wurlitzer Foundation of New Mexico",
+      "country": "United States",
+      "location": "Taos, New Mexico",
+      "deadline": "2027-01-18",
+      "deadlineType": "fixed",
+      "category": "residency",
+      "funding": "Fund: partial\nApplication fee: $30\nProgramme fee: none\nTravel: you pay\nStay: covered (rent-free utilities-paid casita)\nLiving: you pay (food)\nYou pay in total: $30",
+      "eligibility": "Visual artists (painters, illustrators, photographers, sculptors, filmmakers, ceramicists), literary artists, music composers. Degree: not required. Who can apply: creative artists from all over the world, any nationality, any age or experience. IELTS: not required. NET: not required. Language: English. Age: not stated.",
+      "url": "https://wurlitzerfoundation.org/apply",
+      "officialUrl": "https://wurlitzerfoundation.org/apply",
+      "visaSponsor": "not stated",
+      "phdType": null,
+      "verified": true,
+      "verifyNote": "Confirmed on official HWF apply page. Accepting applications for 2028 sessions (Jan-Apr, Jun-Aug, Sep-Dec) until 18 Jan 2027 11:59 PM MT. $30 application fee. Rent-free fully furnished private casita with utilities. No expectations or quotas. Residents pay own food and transportation. $300 deposit if selected (half refundable). Limited fee waivers available for hardship.",
+      "addedAt": "2026-12-07T00:45:00Z"
     }
   ]
 }
