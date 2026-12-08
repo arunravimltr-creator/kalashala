@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T00:45:00Z",
+  "updatedAt": "2026-12-08T00:46:00Z",
   "items": [
     {
       "id": "casa-velazquez-air-2027-2028",
@@ -247,6 +247,44 @@
       "verified": true,
       "verifyNote": "Confirmed on official HWF apply page. Accepting applications for 2028 sessions (Jan-Apr, Jun-Aug, Sep-Dec) until 18 Jan 2027 11:59 PM MT. $30 application fee. Rent-free fully furnished private casita with utilities. No expectations or quotas. Residents pay own food and transportation. $300 deposit if selected (half refundable). Limited fee waivers available for hardship.",
       "addedAt": "2026-12-07T00:45:00Z"
+    },
+    {
+      "id": "mbzuai-major-public-artwork-2027",
+      "title": "Major Public Artwork Commission for MBZUAI Campus",
+      "org": "Mohamed bin Zayed University of Artificial Intelligence (MBZUAI)",
+      "country": "United Arab Emirates",
+      "location": "Abu Dhabi",
+      "deadline": "2026-12-18",
+      "deadlineType": "fixed",
+      "category": "artist",
+      "funding": "Fund: fully funded\nApplication fee: free\nProgramme fee: none\nTravel: not stated (covered for shortlisted site visit)\nStay: not stated (covered for shortlisted site visit)\nLiving: not stated\nYou pay in total: not stated",
+      "eligibility": "Professional artists, artist teams and collectives worldwide aged 18 or over with a track record of delivering large-scale public sculpture or installation at comparable scale, budget and technical complexity. Degree: not required. Who can apply: international. IELTS: not required. NET: not required. Language: English. Age: 18+.",
+      "url": "https://mbzuai.ac.ae/campus-community/artworks-special-collections/open-call",
+      "officialUrl": "https://mbzuai.ac.ae/campus-community/artworks-special-collections/open-call",
+      "visaSponsor": "not stated",
+      "phdType": null,
+      "verified": true,
+      "verifyNote": "Confirmed on official MBZUAI open call page and Stage 1 RFQ PDF. Deadline 18 Dec 2026 5pm GST. Two-stage process: Stage 1 qualifications only (free to apply); shortlisted finalists receive US$5,000 honorarium plus covered economy travel and accommodation for site visit. Commission budget up to US$250,000 inclusive of all costs. Requires portfolio of at least three large-scale/public works.",
+      "addedAt": "2026-12-08T00:46:00Z"
+    },
+    {
+      "id": "virginia-a-groot-foundation-grant-2027",
+      "title": "Virginia A. Groot Foundation Grant 2027 (Sculpture)",
+      "org": "Virginia A. Groot Foundation",
+      "country": "United States",
+      "location": "Remote / International",
+      "deadline": "2027-01-09",
+      "deadlineType": "fixed",
+      "category": "artist",
+      "funding": "Fund: application fee only\nApplication fee: $7\nProgramme fee: none\nTravel: not stated\nStay: not stated\nLiving: not stated\nYou pay in total: $7",
+      "eligibility": "Artists working in ceramic sculpture or sculpture of diverse mediums, any career stage (emerging to mature). Must be 21+ at deadline. Students enrolled full- or part-time not eligible; student work not accepted. Degree: not required. Who can apply: international artists. IELTS: not required. NET: not required. Language: English. Age: 21+.",
+      "url": "https://www.virginiaagrootfoundation.org/grants/",
+      "officialUrl": "https://www.virginiaagrootfoundation.org/grants/",
+      "visaSponsor": "not stated",
+      "phdType": null,
+      "verified": true,
+      "verifyNote": "Confirmed on official Virginia A. Groot Foundation grants and eligibility pages. Applications open; deadline 9 Jan 2027 11:59 PM CT via SlideRoom. Three grants: $60,000 / $30,000 / $20,000. $7 application fee. Funds support living, travel, materials and studio time. Open to international artists.",
+      "addedAt": "2026-12-08T00:46:00Z"
     }
   ]
 }
