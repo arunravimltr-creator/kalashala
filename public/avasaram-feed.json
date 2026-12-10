@@ -1,1 +1,43 @@
-PLACEHOLDER_CONTENT
+{
+  "updatedAt": "2026-12-10T00:46:11Z",
+  "items": [
+    {
+      "id": "farm-studio-india-2027",
+      "title": "Farm Studio International Artist Residency 2027",
+      "org": "Farm Studio",
+      "country": "India",
+      "location": "Andore, Rajasthan",
+      "deadline": "2026-12-22",
+      "deadlineType": "fixed",
+      "category": "residency",
+      "funding": "Fund: self-funded\nApplication fee: not stated\nProgramme fee: not stated\nTravel: you pay\nStay: covered\nLiving: covered\nYou pay in total: not stated",
+      "eligibility": "Open to emerging and established artists of all disciplines and media including painting, sculpture, installation. No specific degree required. Who can apply: international and Indian artists. IELTS required: not stated. NET required: not stated. Language: not stated. Age: not stated.",
+      "url": "https://farmstudioindia.org/art-residency/",
+      "officialUrl": "https://farmstudioindia.org/art-residency/",
+      "visaSponsor": false,
+      "phdType": null,
+      "verified": true,
+      "verifyNote": "Confirmed on official Farm Studio page; sessions Oct-Dec 2027; self-funded with accommodation and meals included in fee (fee amount not stated on page).",
+      "addedAt": "2026-12-10T00:46:11Z"
+    },
+    {
+      "id": "kiar-one-world-2026-27",
+      "title": "KIAR One World Residency",
+      "org": "Kalanirvana International Art Residency",
+      "country": "India",
+      "location": "Bhubaneswar, Odisha",
+      "deadline": "2026-12-15",
+      "deadlineType": "rolling",
+      "category": "residency",
+      "funding": "Fund: self-funded\nApplication fee: not stated\nProgramme fee: 850 USD or Rs 72250 for 15 days; 1500 USD or Rs 127500 for 30 days (whichever higher)\nTravel: you pay\nStay: covered\nLiving: you pay (meals optional extra ~15 USD/day)\nYou pay in total: programme fee + travel + meals if not self-cooking",
+      "eligibility": "Emerging, self-taught, fine art graduates, mid-career, established artists in visual arts, painting, sculpture etc. Who can apply: Indian and international. IELTS required: not stated. NET required: not stated. Language: English and Hindi spoken. Age: not stated.",
+      "url": "https://kalanirvana.com/one-world-residency/",
+      "officialUrl": "https://kalanirvana.com/one-world-residency/",
+      "visaSponsor": false,
+      "phdType": null,
+      "verified": true,
+      "verifyNote": "Confirmed on official Kalanirvana page; self-funded with stated fees for single occupancy; flexible durations.",
+      "addedAt": "2026-12-10T00:46:11Z"
+    }
+  ]
+}
