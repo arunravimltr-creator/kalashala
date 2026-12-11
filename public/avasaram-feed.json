@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T00:46:11Z",
+  "updatedAt": "2026-12-11T00:45:00Z",
   "items": [
     {
       "id": "farm-studio-india-2027",
@@ -38,6 +38,44 @@
       "verified": true,
       "verifyNote": "Confirmed on official Kalanirvana page; self-funded with stated fees for single occupancy; flexible durations.",
       "addedAt": "2026-12-10T00:46:11Z"
+    },
+    {
+      "id": "adkx-air-2027",
+      "title": "Adirondack Experience Artist-in-Residence Program 2027",
+      "org": "Adirondack Experience (ADKX)",
+      "country": "USA",
+      "location": "Blue Mountain Lake, New York",
+      "deadline": "2026-12-11",
+      "deadlineType": "fixed",
+      "category": "residency",
+      "funding": "Fund: fully funded\nApplication fee: free\nProgramme fee: none\nTravel: covered\nStay: covered\nLiving: you pay\nYou pay in total: not stated",
+      "eligibility": "Visual artists with direct connection to the visual arts; portfolio of 8-15 works including at least five publicly exhibited or sold. No specific degree required. Who can apply: international and US artists. IELTS required: not stated. NET required: not stated. Language: English (must speak directly with visitors). Age: not stated.",
+      "url": "https://www.theadkx.org/adirondack-experience-artist-in-residence/",
+      "officialUrl": "https://www.theadkx.org/adirondack-experience-artist-in-residence/",
+      "visaSponsor": false,
+      "phdType": null,
+      "verified": true,
+      "verifyNote": "Confirmed on official ADKX page; four one-month residencies June-Sep 2027; $5000 stipend + $500 travel allowance + free on-site housing; own materials and meals; applications by email due 5pm EST 11 Dec 2026; no visa sponsorship.",
+      "addedAt": "2026-12-11T00:45:00Z"
+    },
+    {
+      "id": "woodhaven-air-2027",
+      "title": "Woodhaven Artist in Residence Program 2027",
+      "org": "UBC Okanagan Faculty of Creative and Critical Studies",
+      "country": "Canada",
+      "location": "Kelowna, British Columbia",
+      "deadline": "2027-02-18",
+      "deadlineType": "fixed",
+      "category": "residency",
+      "funding": "Fund: fully funded\nApplication fee: free\nProgramme fee: none\nTravel: covered\nStay: covered\nLiving: covered\nYou pay in total: none",
+      "eligibility": "Artists and writers in visual arts, digital arts, performance, community-based practices; preference for emerging/early-career and BIPOC. No specific degree required. Who can apply: Canadian and international. IELTS required: not stated. NET required: not stated. Language: not stated. Age: not stated.",
+      "url": "https://fccs.ok.ubc.ca/about/events-workshops/artist-in-residence/",
+      "officialUrl": "https://fccs.ok.ubc.ca/about/events-workshops/artist-in-residence/",
+      "visaSponsor": false,
+      "phdType": null,
+      "verified": true,
+      "verifyNote": "Confirmed on official UBC Okanagan page; 2-4 week summer 2027 residency (Jul-Aug); CAD 5000 (prorated) covers travel, per diem, incidentals and materials; free housing and studio; meals responsibility but per diem included; applications due 18 Feb 2027.",
+      "addedAt": "2026-12-11T00:45:00Z"
     }
   ]
 }
