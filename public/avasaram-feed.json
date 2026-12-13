@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T00:45:45Z",
+  "updatedAt": "2026-12-13T00:45:00Z",
   "items": [
     {
       "id": "farm-studio-india-2027",
@@ -152,6 +152,25 @@
       "verified": true,
       "verifyNote": "Confirmed on official PKF page; rolling unrestricted grants up to $50,000 for one year professional needs including living; free application; international painters/sculptors/paper artists eligible; review 9-12 months.",
       "addedAt": "2026-12-12T00:45:45Z"
+    },
+    {
+      "id": "antalla-solais-cairdeas-winter-2027",
+      "title": "C\u00e0irdeas / The Kinship Residency \u2013 Winter 2027",
+      "org": "An Talla Solais with Afro Art Lab",
+      "country": "UK",
+      "location": "Ullapool, Scottish Highlands",
+      "deadline": "2026-12-14",
+      "deadlineType": "fixed",
+      "category": "residency",
+      "funding": "Fund: fully funded\nApplication fee: free\nProgramme fee: none\nTravel: not stated\nStay: covered\nLiving: you pay\nYou pay in total: not stated",
+      "eligibility": "Visual BPOC artists working in any medium. No specific degree required. Who can apply: BPOC visual artists worldwide. IELTS required: not stated. NET required: not stated. Language: not stated. Age: not stated.",
+      "url": "https://www.antallasolais.org/opencall",
+      "officialUrl": "https://www.antallasolais.org/opencall",
+      "visaSponsor": false,
+      "phdType": null,
+      "verified": true,
+      "verifyNote": "Confirmed on official An Talla Solais open call page; 3-week winter residency Jan-Mar 2027; \u00a3750/week professional fee + free studio/accommodation/mentorship/solo exhibition; day-to-day living costs you pay; travel not stated; applications by email due 14 Dec 2026 midnight; open to BPOC visual artists.",
+      "addedAt": "2026-12-13T00:45:00Z"
     }
   ]
 }
