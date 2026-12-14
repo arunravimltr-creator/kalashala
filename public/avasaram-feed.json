@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T00:45:00Z",
+  "updatedAt": "2026-12-14T00:45:00Z",
   "items": [
     {
       "id": "farm-studio-india-2027",
@@ -171,6 +171,63 @@
       "verified": true,
       "verifyNote": "Confirmed on official An Talla Solais open call page; 3-week winter residency Jan-Mar 2027; \u00a3750/week professional fee + free studio/accommodation/mentorship/solo exhibition; day-to-day living costs you pay; travel not stated; applications by email due 14 Dec 2026 midnight; open to BPOC visual artists.",
       "addedAt": "2026-12-13T00:45:00Z"
+    },
+    {
+      "id": "air-insilo-2027-stage1",
+      "title": "AIR InSILo 2027 Residency when the hourless seeps",
+      "org": "AIR InSILo",
+      "country": "Austria",
+      "location": "Hollabrunn, Lower Austria",
+      "deadline": "2026-12-30",
+      "deadlineType": "fixed",
+      "category": "residency",
+      "funding": "Fund: fully funded\nApplication fee: free (Stage 1); 7 EUR solidarity fee for Stage 2 (waivers available)\nProgramme fee: none\nTravel: covered (up to 400 EUR)\nStay: covered\nLiving: covered (honorarium 2450 EUR flat rate)\nYou pay in total: none (or 7 EUR if proceeding to Stage 2)",
+      "eligibility": "Artists of all media; no age limit; focus on late-emerging and early/mid-career. Not for students currently enrolled in undergraduate or graduate programmes (except PhD). Who can apply: international artists. IELTS required: not stated. NET required: not stated. Language: English (working language). Age: not stated.",
+      "url": "https://in-silo.com/open_call_2027_stage_1",
+      "officialUrl": "https://in-silo.com/open_call_2027_stage_1",
+      "visaSponsor": false,
+      "phdType": null,
+      "verified": true,
+      "verifyNote": "Confirmed on official AIR InSILo page; Stage 1 deadline 30 Dec 2026 23:00 CET; 7-week fully funded residency Apr-Jul 2027 with honorarium 2450 EUR, travel up to 400 EUR, materials up to 400 EUR, transport up to 175 EUR, accommodation and facilities covered; Stage 2 requires 7 EUR solidarity fee.",
+      "addedAt": "2026-12-14T00:45:00Z"
+    },
+    {
+      "id": "down-the-lane-melbourne-2027",
+      "title": "Down the Lane Artist Residency 2027",
+      "org": "Down the Lane Studios with Culture Focus",
+      "country": "Australia",
+      "location": "Collingwood, Melbourne",
+      "deadline": "2026-12-20",
+      "deadlineType": "fixed",
+      "category": "residency",
+      "funding": "Fund: application fee only\nApplication fee: 50 AUD\nProgramme fee: none\nTravel: covered\nStay: covered\nLiving: you pay\nYou pay in total: 50 AUD",
+      "eligibility": "Practising artists worldwide in any medium at any career stage. Who can apply: international. IELTS required: not stated. NET required: not stated. Language: English for application. Age: not stated.",
+      "url": "https://www.culturefocus.com.au/down-the-lane-residency-2027",
+      "officialUrl": "https://www.culturefocus.com.au/down-the-lane-residency-2027",
+      "visaSponsor": false,
+      "phdType": null,
+      "verified": true,
+      "verifyNote": "Confirmed on official Culture Focus page; one-month fully supported residency in March 2027; return airfare, private accommodation with bathroom, private studio ~6x6m, workshop, A$500 production budget covered; A$50 non-refundable application fee; daily living expenses you pay; visa support letter provided.",
+      "addedAt": "2026-12-14T00:45:00Z"
+    },
+    {
+      "id": "joshua-tree-highlands-2027-28",
+      "title": "Joshua Tree Highlands Artist Residency 2027-2028",
+      "org": "Joshua Tree Highlands Artist Residency (JTHAR)",
+      "country": "USA",
+      "location": "Joshua Tree, California",
+      "deadline": "2026-12-15",
+      "deadlineType": "fixed",
+      "category": "residency",
+      "funding": "Fund: partial\nApplication fee: not stated\nProgramme fee: none\nTravel: you pay\nStay: covered\nLiving: you pay (scholarship 1500 USD provided)\nYou pay in total: not stated",
+      "eligibility": "Artists 18+ at all career stages in all media including painting, sculpture, photography, film, installation (no music). Who can apply: US and international. IELTS required: not stated. NET required: not stated. Language: not stated. Age: 18+.",
+      "url": "https://www.jthar.org/apply.html",
+      "officialUrl": "https://www.jthar.org/apply.html",
+      "visaSponsor": false,
+      "phdType": null,
+      "verified": true,
+      "verifyNote": "Confirmed on official JTHAR apply page; applications open to 15 Dec 2026; seven-week residencies May-Jun 2027, Aug-Oct 2027, Jan-Mar 2028; 1500 USD scholarship, own house and studio covered; travel you pay; vehicle needed; application fee not stated on main page (aggregators report 45 USD on portal).",
+      "addedAt": "2026-12-14T00:45:00Z"
     }
   ]
 }
