@@ -1,7 +1,23 @@
 {
-  "fetchedAt": "2026-12-07T14:55:36.395Z",
+  "fetchedAt": "2026-12-14T20:35:44.917Z",
   "source": "live",
   "items": [
+    {
+      "id": "s301eee509ee2f68dc6014898c309e86bf-uploads-2026-12-20261209658877311-pdf",
+      "kind": "register",
+      "title": "Re-opening of Correction Window for Category Correction for Eligible Candidates of Himachal Pradesh-reg.",
+      "url": "https://cdnbbsr.s3waas.gov.in/s301eee509ee2f68dc6014898c309e86bf/uploads/2026/12/20261209658877311.pdf",
+      "published": "2026-12-09",
+      "source": "nta"
+    },
+    {
+      "id": "s301eee509ee2f68dc6014898c309e86bf-uploads-2026-12-20261208672015002-pdf",
+      "kind": "admit",
+      "title": "Release of Admit Card for UGC-NET December 2026-reg.",
+      "url": "https://cdnbbsr.s3waas.gov.in/s301eee509ee2f68dc6014898c309e86bf/uploads/2026/12/20261208672015002.pdf",
+      "published": "2026-12-08",
+      "source": "nta"
+    },
     {
       "id": "s301eee509ee2f68dc6014898c309e86bf-uploads-2026-12-20261201655219007-pdf",
       "kind": "notice",
