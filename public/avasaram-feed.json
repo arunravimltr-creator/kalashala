@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T00:45:00Z",
+  "updatedAt": "2026-12-16T00:45:00Z",
   "items": [
     {
       "id": "farm-studio-india-2027",
@@ -228,6 +228,44 @@
       "verified": true,
       "verifyNote": "Confirmed on official JTHAR apply page; applications open to 15 Dec 2026; seven-week residencies May-Jun 2027, Aug-Oct 2027, Jan-Mar 2028; 1500 USD scholarship, own house and studio covered; travel you pay; vehicle needed; application fee not stated on main page (aggregators report 45 USD on portal).",
       "addedAt": "2026-12-14T00:45:00Z"
+    },
+    {
+      "id": "transforming-trash-air-2027",
+      "title": "Transforming Trash Artist-in-Residence Program 2027",
+      "org": "Transforming Trash with Olmsted County Environmental Resources",
+      "country": "USA",
+      "location": "Rochester, Minnesota",
+      "deadline": "2026-12-31",
+      "deadlineType": "fixed",
+      "category": "residency",
+      "funding": "Fund: fully funded\nApplication fee: free\nProgramme fee: none\nTravel: you pay\nStay: covered\nLiving: covered\nYou pay in total: not stated",
+      "eligibility": "Professional artists with experience working with reclaimed or recycled materials. No specific degree required. Who can apply: local, national and international artists. IELTS required: not stated. NET required: not stated. Language: English. Age: 21+.",
+      "url": "https://www.transformingtrash.org/residency",
+      "officialUrl": "https://www.transformingtrash.org/residency",
+      "visaSponsor": false,
+      "phdType": null,
+      "verified": true,
+      "verifyNote": "Confirmed on official Transforming Trash residency page; applications open 1-31 Dec 2026 11:59pm CT; two individual one-month residencies May-Sep 2027; $2500 artist stipend + up to $500 supplemental materials + four weeks lodging + studio access to reclaimed materials; travel not covered; free application; open to international artists.",
+      "addedAt": "2026-12-16T00:45:00Z"
+    },
+    {
+      "id": "oxbow-summer-fellowship-2027",
+      "title": "Ox-Bow Summer Fellowship 2027",
+      "org": "Ox-Bow School of Art & Artists' Residency",
+      "country": "USA",
+      "location": "Saugatuck, Michigan",
+      "deadline": "2027-01-31",
+      "deadlineType": "fixed",
+      "category": "residency",
+      "funding": "Fund: fully funded\nApplication fee: free\nProgramme fee: none\nTravel: covered\nStay: covered\nLiving: covered\nYou pay in total: none",
+      "eligibility": "Senior-level BFA students, MFA students, postgraduates, and artists with equivalent professional experience. Who can apply: emerging visual artists worldwide. IELTS required: not stated. NET required: not stated. Language: English. Age: not stated.",
+      "url": "https://www.ox-bow.org/fellowship-program",
+      "officialUrl": "https://www.ox-bow.org/fellowship-program",
+      "visaSponsor": false,
+      "phdType": null,
+      "verified": true,
+      "verifyNote": "Confirmed on official Ox-Bow fellowship page; deadline extended to 31 Jan 2027 11:59pm ET; 12-week fully funded residency 3 Jun-28 Aug 2027; $300 weekly stipend + travel stipend + dedicated studio + room & board + all meals; 20 hours/week campus contribution; free application; open to artists with equivalent experience.",
+      "addedAt": "2026-12-16T00:45:00Z"
     }
   ]
 }
