@@ -1,7 +1,15 @@
 {
-  "fetchedAt": "2026-12-14T20:35:44.917Z",
+  "fetchedAt": "2026-12-21T11:38:12.552Z",
   "source": "live",
   "items": [
+    {
+      "id": "301eee509ee2f68dc6014898c309e86bf-uploads-2026-12-202612191979988806-pdf",
+      "kind": "notice",
+      "title": "Schedule of UGC-NET December 2026 Examination to be held on 21 December 2026-reg.",
+      "url": "https://cdnbbsr.s3waas.gov.in/s301eee509ee2f68dc6014898c309e86bf/uploads/2026/12/202612191979988806.pdf",
+      "published": "2026-12-19",
+      "source": "nta"
+    },
     {
       "id": "s301eee509ee2f68dc6014898c309e86bf-uploads-2026-12-20261209658877311-pdf",
       "kind": "register",
@@ -88,14 +96,6 @@
       "title": "Opening of the online registration portal for submission of Online Application Form for UGC-NET December 2026 examination – reg",
       "url": "https://cdnbbsr.s3waas.gov.in/s301eee509ee2f68dc6014898c309e86bf/uploads/2026/10/202610081928217016.pdf",
       "published": "2026-10-08",
-      "source": "nta"
-    },
-    {
-      "id": "s301eee509ee2f68dc6014898c309e86bf-uploads-2026-09-20260924982245914-pdf",
-      "kind": "notice",
-      "title": "Public Notice regarding Issuance of e-Certificates for UGC-NET June 2026 Examination",
-      "url": "https://cdnbbsr.s3waas.gov.in/s301eee509ee2f68dc6014898c309e86bf/uploads/2026/09/20260924982245914.pdf",
-      "published": "2026-09-24",
       "source": "nta"
     }
   ]
