@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T00:45:00Z",
+  "updatedAt": "2026-12-22T00:45:50Z",
   "items": [
     {
       "id": "farm-studio-india-2027",
@@ -190,6 +190,63 @@
       "verified": true,
       "verifyNote": "Confirmed on official Ox-Bow page; deadline extended to 31 Jan 2027 11:59 p.m. ET; fully funded 12-week live-work fellowship June 3-Aug 28 2027 with private studio, room & board, meals, $300 weekly stipend, travel stipend; fellows contribute 20 hours/week to campus operations; open to artists with equivalent professional experience.",
       "addedAt": "2026-12-21T00:45:00Z"
+    },
+    {
+      "id": "anderson-center-artist-residency-2027",
+      "title": "Anderson Center Artist Residency 2027",
+      "org": "Anderson Center at Tower View",
+      "country": "USA",
+      "location": "Red Wing, Minnesota",
+      "deadline": "2027-01-12",
+      "deadlineType": "fixed",
+      "category": "residency",
+      "funding": "Fund: application fee only\nApplication fee: 30 USD\nProgramme fee: none\nTravel: you pay\nStay: covered\nLiving: covered (chef-prepared meals and groceries)\nYou pay in total: 30 USD + travel costs",
+      "eligibility": "Artists of exceptional promise and demonstrated accomplishment in visual, literary, performing arts or interdisciplinary fields. Who can apply: international and US-based artists at any career stage. IELTS required: not stated. NET required: not stated. Language: English. Age: not stated.",
+      "url": "https://www.andersoncenter.org/residency-program/",
+      "officialUrl": "https://www.andersoncenter.org/residency-program/",
+      "visaSponsor": false,
+      "phdType": null,
+      "verified": true,
+      "verifyNote": "Confirmed on official Anderson Center page; applications open for 2027 season (May, June, July, August, October sessions of 2-4 weeks); no residency fee, private room and studio, all meals provided; $30 application fee; travel to Red Wing or MSP airport not covered (pickup available on start/end days). Deadline noon CST 12 Jan 2027.",
+      "addedAt": "2026-12-22T00:45:50Z"
+    },
+    {
+      "id": "ucross-fall-2027-residency",
+      "title": "Ucross Foundation Fall 2027 Artist Residency",
+      "org": "Ucross Foundation",
+      "country": "USA",
+      "location": "Ucross, Wyoming",
+      "deadline": "2027-01-15",
+      "deadlineType": "fixed",
+      "category": "residency",
+      "funding": "Fund: application fee only\nApplication fee: 40 USD\nProgramme fee: none\nTravel: you pay\nStay: covered\nLiving: covered (meals by professional chef)\nYou pay in total: 40 USD + travel costs to Sheridan, WY (materials you provide)",
+      "eligibility": "Visual artists, writers, composers, choreographers, interdisciplinary and performance artists with professional standing; emerging and established welcome. No students. Who can apply: artists worldwide. IELTS required: not stated. NET required: not stated. Language: English (work samples). Age: not stated.",
+      "url": "https://www.ucrossfoundation.org/residency-program.html",
+      "officialUrl": "https://www.ucrossfoundation.org/residency-program.html",
+      "visaSponsor": false,
+      "phdType": null,
+      "verified": true,
+      "verifyNote": "Confirmed on official Ucross Foundation page; open call for Fall 2027 session (August through early December) closes 15 Jan 2027 11:59 p.m. MT; $40 application fee, no residency charge, private studio, living accommodations, meals covered; travel and working materials you pay. Residencies 2-6 weeks.",
+      "addedAt": "2026-12-22T00:45:50Z"
+    },
+    {
+      "id": "monson-arts-spring-2027-residency",
+      "title": "Monson Arts Spring 2027 Residencies",
+      "org": "Monson Arts",
+      "country": "USA",
+      "location": "Monson, Maine",
+      "deadline": "2027-01-15",
+      "deadlineType": "fixed",
+      "category": "residency",
+      "funding": "Fund: application fee only\nApplication fee: not stated\nProgramme fee: none\nTravel: you pay\nStay: covered\nLiving: covered (all meals + $500 stipend for 4-week or $250 for 2-week)\nYou pay in total: not stated + travel costs",
+      "eligibility": "Open to anyone at any stage of their career working in visual arts, writing, and related fields (audio, video, photography, woodworking, movement). Who can apply: international and US artists. IELTS required: not stated. NET required: not stated. Language: English. Age: not stated.",
+      "url": "https://monsonarts.org/residencies/overview/",
+      "officialUrl": "https://monsonarts.org/residencies/overview/",
+      "visaSponsor": false,
+      "phdType": null,
+      "verified": true,
+      "verifyNote": "Confirmed on official Monson Arts overview page; next open call Dec 1 2026 \u2013 Jan 15 2027 for Spring 2027 sessions (2- or 4-week); private studio, private bedroom in shared housing, all meals, and stipend; travel not covered. Application via SlideRoom.",
+      "addedAt": "2026-12-22T00:45:50Z"
     }
   ]
 }
