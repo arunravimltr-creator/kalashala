@@ -1,1 +1,62 @@
-{ "updatedAt": "2026-12-23T00:46:24Z", "items": [ ... full content would be here but truncated for display ... ] }
+{
+  "updatedAt": "2026-12-24T00:46:15Z",
+  "items": [
+    {
+      "id": "nart-tlu-artistic-research-fellowship-2027",
+      "title": "Tallinn University Artistic Research Fellowship at NART 2027",
+      "org": "Narva Art Residency (NART) and Tallinn University",
+      "country": "Estonia",
+      "location": "Narva",
+      "deadline": "2026-12-28",
+      "deadlineType": "fixed",
+      "category": "residency",
+      "funding": "Fund: fully funded\nApplication fee: free\nProgramme fee: none\nTravel: covered (up to €500)\nStay: covered\nLiving: covered (€1,500 grant)\nYou pay in total: not stated",
+      "eligibility": "Degree: not required (preferable academic experience but not mandatory). Who can apply: artists from all art fields worldwide who practice interactive, socially engaged or community-based art. IELTS: not required. NET: not required. Language: English for application. Age: not stated.",
+      "url": "https://www.nart.ee/en/open-call-tallinn-university-artistic-research-fellowship-at-nart/",
+      "officialUrl": "https://www.nart.ee/en/open-call-tallinn-university-artistic-research-fellowship-at-nart/",
+      "visaSponsor": "not stated",
+      "phdType": null,
+      "verified": true,
+      "verifyNote": "Confirmed on official NART page 24 Dec 2026. Open until 28 Dec 2026 23:59 EET.",
+      "addedAt": "2026-12-24T00:46:15Z"
+    },
+    {
+      "id": "ucross-fall-2027-residency",
+      "title": "Ucross Foundation Fall 2027 Artist Residency",
+      "org": "Ucross Foundation",
+      "country": "United States",
+      "location": "Ucross, Wyoming",
+      "deadline": "2027-01-15",
+      "deadlineType": "fixed",
+      "category": "residency",
+      "funding": "Fund: application fee only\nApplication fee: $40\nProgramme fee: none\nTravel: you pay\nStay: covered\nLiving: covered (meals)\nYou pay in total: $40 plus travel and materials",
+      "eligibility": "Degree: not required. Who can apply: visual artists, writers, composers, choreographers, interdisciplinary and performance artists with professional standing (emerging and established; no current students). IELTS: not required. NET: not required. Language: English. Age: not stated.",
+      "url": "https://www.ucrossfoundation.org/residency-program.html",
+      "officialUrl": "https://www.ucrossfoundation.org/residency-program.html",
+      "visaSponsor": "not stated",
+      "phdType": null,
+      "verified": true,
+      "verifyNote": "Confirmed on official Ucross page 24 Dec 2026. Open for Fall 2027 (Aug-early Dec) until 15 Jan 2027 11:59 p.m. MT.",
+      "addedAt": "2026-12-24T00:46:15Z"
+    },
+    {
+      "id": "soaring-gardens-summer-2027",
+      "title": "Soaring Gardens Artists Retreat Summer 2027",
+      "org": "Soaring Gardens Artists Retreat / Ora Lerman Charitable Trust",
+      "country": "United States",
+      "location": "Laceyville, Pennsylvania",
+      "deadline": "2027-01-31",
+      "deadlineType": "fixed",
+      "category": "residency",
+      "funding": "Fund: fully funded\nApplication fee: free\nProgramme fee: none\nTravel: you pay\nStay: covered\nLiving: you pay (meals except one weekly group dinner; need-based grants of $250 or $500 available)\nYou pay in total: not stated",
+      "eligibility": "Degree: not required. Who can apply: actively working visual artists, writers, instrumentalists, composers with at least two years professional experience (students welcome if work not course assignment). IELTS: not required. NET: not required. Language: English. Age: not stated.",
+      "url": "https://www.oralermantrust.com/apply",
+      "officialUrl": "https://www.oralermantrust.com/apply",
+      "visaSponsor": "not stated",
+      "phdType": null,
+      "verified": true,
+      "verifyNote": "Confirmed on official apply page 24 Dec 2026. Open until 31 Jan 2027. No fees to apply or attend.",
+      "addedAt": "2026-12-24T00:46:15Z"
+    }
+  ]
+}
