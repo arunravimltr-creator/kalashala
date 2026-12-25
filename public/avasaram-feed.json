@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T00:46:15Z",
+  "updatedAt": "2026-12-25T00:45:56Z",
   "items": [
     {
       "id": "nart-tlu-artistic-research-fellowship-2027",
@@ -57,6 +57,44 @@
       "verified": true,
       "verifyNote": "Confirmed on official apply page 24 Dec 2026. Open until 31 Jan 2027. No fees to apply or attend.",
       "addedAt": "2026-12-24T00:46:15Z"
+    },
+    {
+      "id": "anderson-center-2027-residency",
+      "title": "Anderson Center at Tower View Artist Residency Program 2027",
+      "org": "Anderson Center at Tower View",
+      "country": "United States",
+      "location": "Red Wing, Minnesota",
+      "deadline": "2027-01-12",
+      "deadlineType": "fixed",
+      "category": "residency",
+      "funding": "Fund: application fee only\nApplication fee: $30\nProgramme fee: none\nTravel: you pay\nStay: covered\nLiving: covered (chef-prepared meals)\nYou pay in total: $30 plus travel and materials",
+      "eligibility": "Degree: not required. Who can apply: emerging, mid-career, and established visual artists, writers, composers, choreographers, multidisciplinary artists, musicians, performance artists, scholars, translators from anywhere in the world. IELTS: not required. NET: not required. Language: English. Age: not stated.",
+      "url": "https://www.andersoncenter.org/residency-program/",
+      "officialUrl": "https://www.andersoncenter.org/residency-program/",
+      "visaSponsor": "not stated",
+      "phdType": null,
+      "verified": true,
+      "verifyNote": "Confirmed on official Anderson Center page and Submittable listing 25 Dec 2026. Open until 12 Jan 2027 12:00 p.m. CST. No residency fee; stay and meals covered.",
+      "addedAt": "2026-12-25T00:45:56Z"
+    },
+    {
+      "id": "warp-wood-fellowships-2027-2028",
+      "title": "WARP Wood Fellowships 2027 & 2028",
+      "org": "Museum for Art in Wood",
+      "country": "United States",
+      "location": "Philadelphia, Pennsylvania",
+      "deadline": "2027-01-04",
+      "deadlineType": "fixed",
+      "category": "residency",
+      "funding": "Fund: fully funded\nApplication fee: free\nProgramme fee: none\nTravel: covered (reimbursed round-trip to Philadelphia)\nStay: covered\nLiving: covered (weekly stipend)\nYou pay in total: not stated",
+      "eligibility": "Degree: not required for Artist Fellow (Student Fellow for recent graduates or current students). Who can apply: professional artists working in wood (sculpture, furniture, etc.), student artists, documentary artists, scholars. IELTS: not required. NET: not required. Language: English. Age: not stated.",
+      "url": "https://museumforartinwood.org/warp-wood-2027-2028-open-call/",
+      "officialUrl": "https://museumforartinwood.org/warp-wood-2027-2028-open-call/",
+      "visaSponsor": "not stated",
+      "phdType": null,
+      "verified": true,
+      "verifyNote": "Confirmed on official Museum for Art in Wood page 25 Dec 2026. Open until 4 Jan 2027 11:59 p.m. EST. Fully funded with stipend, housing, travel reimbursement.",
+      "addedAt": "2026-12-25T00:45:56Z"
     }
   ]
 }
