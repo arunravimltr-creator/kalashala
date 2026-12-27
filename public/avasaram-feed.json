@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T00:45:55Z",
+  "updatedAt": "2026-12-27T00:45:40Z",
   "items": [
     {
       "id": "nart-tlu-artistic-research-fellowship-2027",
@@ -190,6 +190,63 @@
       "verified": true,
       "verifyNote": "Confirmed on official MFAH pages 26 Dec 2026. Open until 8 Jan 2027. 23-month residency Sep 2027–Jul 2029 with $100k stipend, private studio; housing not provided.",
       "addedAt": "2026-12-26T00:45:55Z"
+    },
+    {
+      "id": "artlink-fort-dunree-2027-residency",
+      "title": "Artlink Fort Dunree Artist Residencies 2027",
+      "org": "Artlink at Fort Dunree",
+      "country": "Ireland",
+      "location": "Fort Dunree, Co. Donegal",
+      "deadline": "2027-01-12",
+      "deadlineType": "fixed",
+      "category": "residency",
+      "funding": "Fund: fully funded\nApplication fee: free\nProgramme fee: none\nTravel: covered (within €7500 stipend)\nStay: covered\nLiving: covered\nYou pay in total: not stated",
+      "eligibility": "Degree: not required. Who can apply: professional visual artists worldwide in any discipline (sculpture, photography, painting, installation, video etc.); one international place. IELTS: not required. NET: not required. Language: English. Age: not stated.",
+      "url": "https://www.artlink.ie/opportunities/",
+      "officialUrl": "https://www.artlink.ie/opportunities/",
+      "visaSponsor": "not stated",
+      "phdType": null,
+      "verified": true,
+      "verifyNote": "Confirmed on official Artlink page and PDF guidelines 27 Dec 2026. Open until 12 midnight 12 Jan 2027. €7500 for international covers flights, accommodation, transport, materials, living and artist fee; artist arranges and manages budget.",
+      "addedAt": "2026-12-27T00:45:40Z"
+    },
+    {
+      "id": "monson-arts-spring-2027",
+      "title": "Monson Arts Spring 2027 Residencies",
+      "org": "Monson Arts",
+      "country": "United States",
+      "location": "Monson, Maine",
+      "deadline": "2027-01-15",
+      "deadlineType": "fixed",
+      "category": "residency",
+      "funding": "Fund: application fee only\nApplication fee: $25\nProgramme fee: none\nTravel: you pay\nStay: covered\nLiving: covered (meals)\nYou pay in total: $25 plus travel and materials",
+      "eligibility": "Degree: not required (no current BFA or MFA students). Who can apply: visual artists and writers at any career stage worldwide with working knowledge of English. IELTS: not required. NET: not required. Language: English. Age: not stated.",
+      "url": "https://monsonarts.org/residencies/overview/",
+      "officialUrl": "https://monsonarts.org/residencies/overview/",
+      "visaSponsor": "not stated",
+      "phdType": null,
+      "verified": true,
+      "verifyNote": "Confirmed on official Monson Arts pages 27 Dec 2026. Open until 15 Jan 2027 11:59 p.m. EST for Spring 2027 sessions (2 or 4 weeks). Private studio, bedroom, all meals, stipend $500 (4 weeks) or $250 (2 weeks).",
+      "addedAt": "2026-12-27T00:45:40Z"
+    },
+    {
+      "id": "good-hart-2027-2028",
+      "title": "Good Hart Artist Residency 2027 & Early 2028",
+      "org": "Good Hart Artist Residency",
+      "country": "United States",
+      "location": "Good Hart, Michigan",
+      "deadline": "2027-01-12",
+      "deadlineType": "fixed",
+      "category": "residency",
+      "funding": "Fund: application fee only\nApplication fee: $35\nProgramme fee: none\nTravel: you pay\nStay: covered\nLiving: covered (food provided)\nYou pay in total: $35 plus travel",
+      "eligibility": "Degree: not required. Who can apply: visual artists, writers, and composers pursuing their work as a professional career, any stage. IELTS: not required. NET: not required. Language: English. Age: not stated.",
+      "url": "https://goodhartartistresidency.org/apply-now/",
+      "officialUrl": "https://goodhartartistresidency.org/apply-now/",
+      "visaSponsor": "not stated",
+      "phdType": null,
+      "verified": true,
+      "verifyNote": "Confirmed on official Good Hart page 27 Dec 2026. Open until 12 Jan 2027 11:59 p.m. EST. 10-21 day stays with private home, studio (May-Oct), $500 stipend, food; travel and visa you pay.",
+      "addedAt": "2026-12-27T00:45:40Z"
     }
   ]
 }
