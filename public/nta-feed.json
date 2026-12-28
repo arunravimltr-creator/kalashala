@@ -1,7 +1,23 @@
 {
-  "fetchedAt": "2026-12-21T11:38:12.552Z",
+  "fetchedAt": "2026-12-28T12:54:06.110Z",
   "source": "live",
   "items": [
+    {
+      "id": "301eee509ee2f68dc6014898c309e86bf-uploads-2026-12-202612271409987623-pdf",
+      "kind": "key",
+      "title": "Display of Provisional Answer Key(s) and question Paper with recorded Responses for inviting challenges to the Provisional Answer Key(s) of UGC-NET December 2026 Exam",
+      "url": "https://cdnbbsr.s3waas.gov.in/s301eee509ee2f68dc6014898c309e86bf/uploads/2026/12/202612271409987623.pdf",
+      "published": "2026-12-27",
+      "source": "nta"
+    },
+    {
+      "id": "n-s301eee509ee2f68dc6014898c309e86bf-uploads-2026-12-202612234558451-pdf",
+      "kind": "notice",
+      "title": "Subject-wise attendance in UGC-NET December 2026 Examination-reg.",
+      "url": "https://cdnbbsr.s3waas.gov.in/s301eee509ee2f68dc6014898c309e86bf/uploads/2026/12/202612234558451.pdf",
+      "published": "2026-12-23",
+      "source": "nta"
+    },
     {
       "id": "301eee509ee2f68dc6014898c309e86bf-uploads-2026-12-202612191979988806-pdf",
       "kind": "notice",
@@ -80,22 +96,6 @@
       "title": "Extension of Last Date for Submission of Online Application Form for UGC-NET December 2026 Examination – Reg.",
       "url": "https://cdnbbsr.s3waas.gov.in/s301eee509ee2f68dc6014898c309e86bf/uploads/2026/10/20261027659788738.pdf",
       "published": "2026-10-27",
-      "source": "nta"
-    },
-    {
-      "id": "301eee509ee2f68dc6014898c309e86bf-uploads-2026-10-202610161905649093-pdf",
-      "kind": "bulletin",
-      "title": "Corrigendum to the Information Bulletin of UGC-NET December 2026 Examination – reg",
-      "url": "https://cdnbbsr.s3waas.gov.in/s301eee509ee2f68dc6014898c309e86bf/uploads/2026/10/202610161905649093.pdf",
-      "published": "2026-10-16",
-      "source": "nta"
-    },
-    {
-      "id": "301eee509ee2f68dc6014898c309e86bf-uploads-2026-10-202610081928217016-pdf",
-      "kind": "register",
-      "title": "Opening of the online registration portal for submission of Online Application Form for UGC-NET December 2026 examination – reg",
-      "url": "https://cdnbbsr.s3waas.gov.in/s301eee509ee2f68dc6014898c309e86bf/uploads/2026/10/202610081928217016.pdf",
-      "published": "2026-10-08",
       "source": "nta"
     }
   ]
