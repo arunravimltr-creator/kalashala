@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T00:45:40Z",
+  "updatedAt": "2026-12-29T00:45:00Z",
   "items": [
     {
       "id": "nart-tlu-artistic-research-fellowship-2027",
@@ -247,6 +247,25 @@
       "verified": true,
       "verifyNote": "Confirmed on official Good Hart page 27 Dec 2026. Open until 12 Jan 2027 11:59 p.m. EST. 10-21 day stays with private home, studio (May-Oct), $500 stipend, food; travel and visa you pay.",
       "addedAt": "2026-12-27T00:45:40Z"
+    },
+    {
+      "id": "stereolux-arts-tech-ecologies-2027",
+      "title": "Stereolux Arts · Technologies · Écologies Residency 2027",
+      "org": "Stereolux and Institute for Future Technologies",
+      "country": "France",
+      "location": "Nantes",
+      "deadline": "2027-01-08",
+      "deadlineType": "fixed",
+      "category": "residency",
+      "funding": "Fund: fully funded\nApplication fee: free\nProgramme fee: none\nTravel: not stated\nStay: covered\nLiving: covered (€7,000 grant for honoraria and production)\nYou pay in total: not stated",
+      "eligibility": "Degree: not required. Who can apply: artists or collectives of any medium with a confirmed practice (at least one work supported or shown by a cultural organisation) proposing a project on digital technologies and ecological issues. IELTS: not required. NET: not required. Language: French (application materials and form). Age: not stated.",
+      "url": "https://stereolux.org/magazine/appel-candidatures",
+      "officialUrl": "https://stereolux.org/magazine/appel-candidatures",
+      "visaSponsor": "not stated",
+      "phdType": null,
+      "verified": true,
+      "verifyNote": "Confirmed on official Stereolux page 29 Dec 2026. Open until 8 Jan 2027 23:59. €7,000 grant, accommodation, 100 m² studio, digital fab access.",
+      "addedAt": "2026-12-29T00:45:00Z"
     }
   ]
 }
