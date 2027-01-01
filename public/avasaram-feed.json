@@ -1,1 +1,43 @@
-See full content in local file; update performed with merged JSON of 20 items
+{
+  "updatedAt": "2027-01-01T00:46:29Z",
+  "items": [
+    {
+      "id": "dotwalk-summer-illumination-2027",
+      "title": "Summer Illumination 2027",
+      "org": "Dotwalk Ajitara Art Residency (DAAR)",
+      "country": "India",
+      "location": "Fatehpur Beri, New Delhi",
+      "deadline": "2027-01-16",
+      "deadlineType": "hard",
+      "category": "residency",
+      "funding": "Fund: fully funded\nApplication fee: free\nProgramme fee: none\nTravel: covered\nStay: covered\nLiving: covered\nYou pay in total: 0",
+      "eligibility": "Emerging artists and creative practitioners based in India. Contemporary visual arts focusing on painting, drawing, and expanded or interdisciplinary forms. Degree: not stated. Who can apply: India-based emerging visual artists. IELTS: not required. NET: not required. Language: not stated. Age: no limit.",
+      "url": "https://dotwalkresidency.com/",
+      "officialUrl": "https://dotwalkresidency.com/",
+      "visaSponsor": false,
+      "phdType": false,
+      "verified": true,
+      "verifyNote": "Confirmed on official site 1 Jan 2027. Provides studio, twin-sharing accommodation, meals, INR 50,000 production/research honorarium, INR 10,000 travel grant.",
+      "addedAt": "2027-01-01T00:46:29Z"
+    },
+    {
+      "id": "ren-air-2027",
+      "title": "ren AiR Digital Artist Residency",
+      "org": "ren",
+      "country": "Online",
+      "location": "Remote",
+      "deadline": "2027-01-15",
+      "deadlineType": "hard",
+      "category": "residency",
+      "funding": "Fund: partial\nApplication fee: free\nProgramme fee: none\nTravel: not stated\nStay: not stated\nLiving: covered\nYou pay in total: not stated",
+      "eligibility": "Open worldwide to artists 18 or older. Categories include Painting & Illustration. Degree: not required. Who can apply: artists anywhere with a clear point of view and willingness to share process. IELTS: not required. NET: not required. Language: English. Age: 18+.",
+      "url": "https://www.ren.global/air",
+      "officialUrl": "https://www.ren.global/air",
+      "visaSponsor": false,
+      "phdType": false,
+      "verified": true,
+      "verifyNote": "Confirmed on official site 1 Jan 2027. Four artists receive USD 5,000 each to develop a project while sharing the process on the ren platform. Eight additional USD 2,000 community prizes. Deadline updated to 15 Jan 2027.",
+      "addedAt": "2027-01-01T00:46:29Z"
+    }
+  ]
+}
