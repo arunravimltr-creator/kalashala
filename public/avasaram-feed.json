@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T00:46:29Z",
+  "updatedAt": "2027-01-02T00:45:00Z",
   "items": [
     {
       "id": "dotwalk-summer-illumination-2027",
@@ -38,6 +38,63 @@
       "verified": true,
       "verifyNote": "Confirmed on official site 1 Jan 2027. Four artists receive USD 5,000 each to develop a project while sharing the process on the ren platform. Eight additional USD 2,000 community prizes. Deadline updated to 15 Jan 2027.",
       "addedAt": "2027-01-01T00:46:29Z"
+    },
+    {
+      "id": "ditrapano-spring-2027",
+      "title": "Spring 2027 Residency",
+      "org": "The Giancarlo DiTrapano Foundation for Literature and the Arts",
+      "country": "Italy",
+      "location": "Sezze Romano",
+      "deadline": "2027-01-10",
+      "deadlineType": "hard",
+      "category": "residency",
+      "funding": "Fund: application fee only\nApplication fee: 20.50 USD\nProgramme fee: none\nTravel: covered\nStay: covered\nLiving: covered\nYou pay in total: 20.50 USD",
+      "eligibility": "Open to writers, translators, musicians, artists (working in all mediums), actors, directors, dancers and other creatives from around the world seeking uninterrupted time to create. Degree: not stated. Who can apply: international visual artists and creatives. IELTS: not required. NET: not required. Language: not stated. Age: no limit.",
+      "url": "https://www.ditrapanofoundation.com/residencies",
+      "officialUrl": "https://www.ditrapanofoundation.com/residencies",
+      "visaSponsor": false,
+      "phdType": false,
+      "verified": true,
+      "verifyNote": "Confirmed on official site 2 Jan 2027. Fully funded including airfare and full room and board at villa in Sezze Romano. Application fee 20.50 USD; fee waivers available by email request by 2 Jan 2027. May 1-15 2027 residency.",
+      "addedAt": "2027-01-02T00:45:00Z"
+    },
+    {
+      "id": "anderson-2027-residency",
+      "title": "2027 Artist Residency Program",
+      "org": "Anderson Center at Tower View",
+      "country": "United States",
+      "location": "Red Wing, Minnesota",
+      "deadline": "2027-01-12",
+      "deadlineType": "hard",
+      "category": "residency",
+      "funding": "Fund: partial\nApplication fee: 30 USD\nProgramme fee: none\nTravel: you pay\nStay: covered\nLiving: covered\nYou pay in total: not stated",
+      "eligibility": "Open to emerging, mid-career and established visual artists, writers, composers, choreographers, multidisciplinary artists and others from anywhere in the world. Degree: not stated. Who can apply: international visual artists of any career stage. IELTS: not required. NET: not required. Language: English. Age: no limit.",
+      "url": "https://www.andersoncenter.org/residency-program/",
+      "officialUrl": "https://www.andersoncenter.org/residency-program/",
+      "visaSponsor": false,
+      "phdType": false,
+      "verified": true,
+      "verifyNote": "Confirmed on official site 2 Jan 2027. Two-to-four-week residencies May-Oct 2027. Live/work space, chef-prepared meals and groceries provided. No programme fee; $30 application fee. Travel to Red Wing or MSP airport is artist's responsibility (pickup available from airport).",
+      "addedAt": "2027-01-02T00:45:00Z"
+    },
+    {
+      "id": "ucross-fall-2027",
+      "title": "Fall 2027 Artist Residency",
+      "org": "Ucross Foundation",
+      "country": "United States",
+      "location": "Ucross, Wyoming",
+      "deadline": "2027-01-15",
+      "deadlineType": "hard",
+      "category": "residency",
+      "funding": "Fund: partial\nApplication fee: 40 USD\nProgramme fee: none\nTravel: you pay\nStay: covered\nLiving: covered\nYou pay in total: not stated",
+      "eligibility": "Open to visual artists, writers, composers, choreographers, interdisciplinary and performance artists, and collaborative teams with professional standing. Both established and emerging welcome. Not open to students. Degree: not stated. Who can apply: international professional visual artists. IELTS: not required. NET: not required. Language: English. Age: no limit.",
+      "url": "https://www.ucrossfoundation.org/residency-program.html",
+      "officialUrl": "https://www.ucrossfoundation.org/residency-program.html",
+      "visaSponsor": false,
+      "phdType": false,
+      "verified": true,
+      "verifyNote": "Confirmed on official site 2 Jan 2027. Residencies Aug-early Dec 2027 (2-6 weeks). Living accommodations, meals, workspace provided. $1,500 stipend. $40 application fee (no waivers). Travel to Sheridan, Wyoming is artist's responsibility.",
+      "addedAt": "2027-01-02T00:45:00Z"
     }
   ]
 }
